@@ -1,1 +1,1 @@
-Welcome to the Fury-of-the-Northmen---Public-releases wiki!
+Welcome to fotn wiki!
