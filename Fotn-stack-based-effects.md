@@ -22,7 +22,7 @@ Fotn introduces stack based effects, which grant strong benefits or penalties, u
 - A stack is consumed when dodging an attack or when hitting a target
 ## Evasion -> Untouchable
 - +10 -> **+15** melee/ranged defense
-- 50% -> **80%** chance to avoid an incoming attack, this is separate from normal hitchance calculations and is halved while rooted, stunned, slightly decreased while exhausted
+- 50% -> **80%** chance to avoid an incoming attack, this is separate from normal hitchance calculations and is halved while rooted/stunned/exhausted
 - A stack is consumed when dodging an attack or taking a hit
 ## Exposed
 - +30% hp damage taken
